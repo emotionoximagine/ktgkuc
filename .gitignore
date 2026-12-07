@@ -1,0 +1,13 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# build artifacts
+*.o
+*.obj
+*.exe
+*.out
+*.pdb
+wallet_tg_miner
+build/
+
+# cross-compiled binaries / archives
+dist/
+*.zip
